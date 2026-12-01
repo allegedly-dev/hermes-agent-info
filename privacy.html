@@ -63,10 +63,10 @@
   </p>
 
   <h2>2. What data is accessed</h2>
-  <p>With the operator's explicit OAuth consent, the application may read:</p>
+  <p>With the operator's explicit OAuth consent, the application may access:</p>
   <ul>
     <li>A Gmail mailbox — message content and metadata, read-only.</li>
-    <li>Google Calendar — event details, read-only.</li>
+    <li>Google Calendar — event details, plus the ability to create and update events on the operator's own calendar. Write access is used only for events the operator explicitly asks the assistant to schedule or change.</li>
     <li>Google Sheets — spreadsheets the operator explicitly opens through the application.</li>
     <li>Google People / contacts — names and contact details, read-only.</li>
   </ul>
@@ -90,7 +90,8 @@
   <h2>4. How data is used</h2>
   <p>
     Data is used solely to answer the operator's own requests — for example, summarising the operator's messages,
-    listing upcoming events, or reading a spreadsheet the operator asked about. There are no secondary uses:
+    listing upcoming events, creating a calendar event the operator asked it to schedule, or reading a spreadsheet
+    the operator asked about. There are no secondary uses:
     no profiling, no advertising, no analytics, no telemetry, and no use of Google user data to train or improve
     general-purpose machine-learning models.
   </p>
